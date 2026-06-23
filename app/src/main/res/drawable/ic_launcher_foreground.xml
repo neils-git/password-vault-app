@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Shield with Glow Accent -->
+    <path
+        android:pathData="M54,25 L80,34 L80,58 C80,73.5 68.9,87.1 54,91 C39.1,87.1 28,73.5 28,58 L28,34 Z"
+        android:fillColor="#00F5D4" />
+
+    <!-- Inner Shield (Provides Contrast Layer) -->
+    <path
+        android:pathData="M54,30 L75,38 L75,58 C75,71.2 65.5,82.8 54,86 C42.5,82.8 33,71.2 33,58 L33,38 Z"
+        android:fillColor="#0B132B" />
+
+    <!-- Lock Keyhole Design inside Shield -->
+    <!-- Circle part of keyhole -->
+    <path
+        android:pathData="M54,44 A6,6 0 1,1 54,56 A6,6 0 1,1 54,44 Z"
+        android:fillColor="#00F5D4" />
+        
+    <!-- Bottom flare of keyhole -->
+    <path
+        android:pathData="M51,52 L57,52 L59,67 L49,67 Z"
+        android:fillColor="#00F5D4" />
+        
+</vector>

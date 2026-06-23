@@ -1,0 +1,6 @@
+{
+  "name": "Password Vault",
+  "description": "A secure, offline-first password manager with master password encryption, biometric support, local backup, and CSV/JSON export options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
